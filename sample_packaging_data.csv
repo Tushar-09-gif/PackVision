@@ -1,0 +1,9 @@
+material_code,brand,pack_size,container_type,cap_colour,material_category,cfb_size_mm,qty_per_cfb,label_type
+DEMO-001,DemoCrop A,1 L,PET bottle,White,PET,450x200x240,10,Roll label
+DEMO-002,DemoCrop A,500 mL,PET bottle,Blue,PET,390x315x185,20,Sheet label
+DEMO-003,DemoCrop B,1 L,HDPE bottle,White,HDPE,455x190x245,10,Roll label
+DEMO-004,DemoCrop C,250 mL,HDPE bottle,Red,HDPE,335x265x285,20,Sheet label
+DEMO-005,DemoCrop D,1 kg,Laminated pouch,N/A,Pouch,760x310x230,6,Printed pouch
+DEMO-006,DemoCrop E,500 mL,Jar,Yellow,Jar,400x320x200,20,Sheet label
+DEMO-007,DemoCrop F,1 L,Three-layer pouch,N/A,Pouch,480x205x245,10,Printed pouch
+DEMO-008,DemoCrop G,250 mL,PET nozzle bottle,White,PET,340x265x285,20,Roll label
