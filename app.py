@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-DATA_PATH = Path(__file__).parent / "data" / "sample_packaging_data.csv"
+DATA_PATH = Path(__file__).parent / "sample_packaging_data.csv"
 
 st.set_page_config(
     page_title="PackVision AI",
